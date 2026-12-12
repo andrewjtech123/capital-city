@@ -3,11 +3,21 @@ title: "Reading order"
 description: "Read the comic by volume, from the free sampler to the latest published issue."
 ---
 
+## Free sampler
+
+Start with [No Backup](/capital-city/issues/no-backup/), the opening installment. Then continue with the complete first issue below.
+
 ## Volume One
 
-<figure class="entry-art entry-art--volume"><img src="/capital-city/atlas/art/no-backup.webp" width="394" height="620" alt="Cover of No Backup." decoding="async"><figcaption>No Backup cover art.</figcaption></figure>
+<figure class="entry-art entry-art--volume"><img src="https://cdn.shopify.com/s/files/1/0596/6895/5158/files/ave-issue-01-cover.jpg?v=1796816202&amp;width=720" width="720" height="1133" alt="Cover of Volume One, Issue One." decoding="async" loading="lazy"><figcaption>Volume One, Issue One cover art.</figcaption></figure>
 
-Start with [No Backup](/capital-city/issues/no-backup/), the free introduction to the rivalry, then read the five issues of Volume One in their collected order.
+1. [No Backup (complete issue)](/capital-city/issues/volume-one-issue-one/)
+2. [The Truth Is Trending](/capital-city/issues/the-truth-is-trending/)
+3. [Everybody’s Watching](/capital-city/issues/everybodys-watching/)
+4. [We Do](/capital-city/issues/we-do/)
+5. [Everybody Home](/capital-city/issues/everybody-home/)
+
+[See the collected Volume One edition](https://enablerrecords.com/products/andrew-vs-the-enabler-volume-one-bundle).
 
 ## Volume Two
 

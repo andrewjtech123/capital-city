@@ -24,7 +24,26 @@ export default defineConfig({
           { label: 'Artist profiles', collapsed: true, autogenerate: { directory: 'artists' } },
         ] },
         { label: 'Places', autogenerate: { directory: 'locations' } },
-        { label: 'Issue guide', autogenerate: { directory: 'issues' } },
+        { label: 'Issue guide', items: [
+          { label: 'All issues', slug: 'issues' },
+          { label: 'Free sampler: No Backup', slug: 'issues/no-backup' },
+          { label: 'Volume One', items: [
+            { label: "1. No Backup (complete issue)", slug: 'issues/volume-one-issue-one' },
+            { label: "2. The Truth Is Trending", slug: 'issues/the-truth-is-trending' },
+            { label: "3. Everybody’s Watching", slug: 'issues/everybodys-watching' },
+            { label: "4. We Do", slug: 'issues/we-do' },
+            { label: "5. Everybody Home", slug: 'issues/everybody-home' },
+          ] },
+          { label: 'Volume Two', items: [
+            { label: "1. Missing Gear", slug: 'issues/missing-gear' },
+            { label: "2. The First Lead", slug: 'issues/the-first-lead' },
+            { label: "3. Status Update", slug: 'issues/status-update' },
+            { label: "4. House Call", slug: 'issues/house-call' },
+          ] },
+          { label: 'Volume Three', items: [
+            { label: "1. The Anxious Population", slug: 'issues/the-anxious-population' },
+          ] },
+        ] },
         { label: 'Songs', autogenerate: { directory: 'songs' } },
       ],
     }),

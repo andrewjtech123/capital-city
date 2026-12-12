@@ -10,3 +10,5 @@ sidebar:
 Andrew breaks a guitar string at the Rock and Roll Nightclub. The Enabler has sold out three nights at the Marquee across the street. One small failure is enough to bring their rivalry into focus.
 
 [Get No Backup](https://enablerrecords.com/pages/no-backup).
+
+Want to keep reading? Go to the [complete Volume One, Issue One](/capital-city/issues/volume-one-issue-one/) or see the [full reading order](/capital-city/reading-order/).
