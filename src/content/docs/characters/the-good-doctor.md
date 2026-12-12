@@ -11,7 +11,7 @@ sidebar:
     <figcaption>The Doctor makes a call from his consulting office in The First Lead.</figcaption>
   </figure>
   <dl class="profile-facts" aria-label="At a glance">
-    <div><dt>Role</dt><dd>Founder and physician</dd></div>
+    <div><dt>Role</dt><dd>Physician and pharmaceutical executive</dd></div>
     <div><dt>Base</dt><dd>Good Doctor Pharmaceuticals</dd></div>
     <div><dt>Illustrated in</dt><dd><a href="/capital-city/issues/the-first-lead/">The First Lead</a> · Vol. 2, Issue 2</dd></div>
   </dl>
