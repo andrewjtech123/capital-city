@@ -32,3 +32,64 @@
 .hero { border-block-end: 3px double var(--sl-color-gray-4); }
 .sl-markdown-content :is(h2,h3) { letter-spacing: -.025em; }
 .sl-markdown-content .card { border-radius: .4rem; }
+
+/* Fast facts beside the portrait; stacked on a phone. */
+.sl-markdown-content .profile-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  max-width: 39rem;
+  margin-block: 1rem 1.5rem;
+}
+.sl-markdown-content .profile-lead--locations,
+.sl-markdown-content .profile-lead--song { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); max-width: 48rem; }
+.sl-markdown-content .profile-lead > .entry-art { margin: 0; }
+.sl-markdown-content .profile-facts {
+  margin: 0;
+  padding: .7rem .9rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: .55rem;
+  background: var(--sl-color-bg-nav);
+}
+.sl-markdown-content .profile-facts div + div { margin-block-start: .7rem; }
+.sl-markdown-content .profile-facts dt {
+  color: var(--sl-color-gray-2);
+  font-weight: 700;
+  font-size: var(--sl-text-xs);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.sl-markdown-content .profile-facts dd { margin: .1rem 0 0; }
+@media (max-width: 35rem) {
+  .sl-markdown-content .profile-lead,
+  .sl-markdown-content .profile-lead--locations,
+  .sl-markdown-content .profile-lead--song { grid-template-columns: minmax(0, 1fr); }
+}
+ /* Lead art: keep published panels readable and the caption close. */
+.sl-markdown-content figure.entry-art {
+  margin: 1rem 0 1.5rem;
+  width: 100%;
+  max-width: 44rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: .55rem;
+  overflow: hidden;
+  background: var(--sl-color-bg-nav);
+}
+.sl-markdown-content figure.entry-art--portrait { max-width: 20rem; }
+.sl-markdown-content figure.entry-art--cover { max-width: 18rem; }
+.sl-markdown-content figure.entry-art--volume { max-width: 12rem; }
+.sl-markdown-content figure.entry-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.sl-markdown-content figure.entry-art--portrait img { max-height: 28rem; }
+.sl-markdown-content figure.entry-art figcaption {
+  margin: 0;
+  padding: .6rem .8rem;
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-2);
+  border-top: 1px solid var(--sl-color-gray-5);
+}
