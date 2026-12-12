@@ -21,6 +21,7 @@ export default defineConfig({
         { label: 'People', autogenerate: { directory: 'characters' } },
         { label: 'Places', autogenerate: { directory: 'locations' } },
         { label: 'Issue guide', autogenerate: { directory: 'issues' } },
+        { label: 'Songs', autogenerate: { directory: 'songs' } },
       ],
     }),
   ],
