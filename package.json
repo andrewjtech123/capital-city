@@ -1,0 +1,19 @@
+{
+  "name": "capital-city",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "0.37.6",
+    "astro": "5.18.2",
+    "leaflet": "1.9.4",
+    "sharp": "^0.34.5"
+  }
+}
