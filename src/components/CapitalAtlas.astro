@@ -7,7 +7,17 @@ const locations = [
   { id: 4, slug: 'good-doctor-pharmaceuticals', name: 'Good Doctor Pharmaceuticals', x: 270, y: 600, text: 'The clinic and facility Nero and Wesson investigate.' },
   { id: 5, slug: 'capital-city-stadium', name: 'Capital City Stadium', x: 706, y: 188, text: 'The city’s stadium. Its exact location is provisional.' },
   { id: 6, slug: 'z-island', name: 'Z Island', x: 1027, y: 763, text: 'An offshore island first seen in House Call. Its exact position is provisional.' },
-].map((place) => ({ ...place, href: base + '/locations/' + place.slug + '/' }));
+  { id: 7, slug: "smaller-than-a-nightclub", name: "Smaller Than a Nightclub", x: 404, y: 237, text: "A little room with a big fundraiser." },
+  { id: 8, slug: "come-as-you-are-woods", name: "Come As You Are Woods", x: 201, y: 171, text: "The forest meeting place." },
+  { id: 9, slug: "experiencers-tent-city", name: "Experiencers Tent City", x: 113, y: 356, text: "A camp near the Come As You Are woods." },
+  { id: 10, slug: "zeds-mansion", name: "Zed’s Mansion", x: 1229, y: 83, text: "Zed’s estate outside the city centre." },
+  { id: 11, slug: "capital-city-hills", name: "Capital City Hills", x: 1289, y: 223, text: "The hillside district that includes One Sounds Way." },
+  { id: 12, slug: "one-sounds-way", name: "One Sounds Way", x: 1145, y: 339, text: "Brian Nilsson’s home in Capital City Hills." },
+].map((place) => ({
+  ...place,
+  href: base + '/locations/' + place.slug + '/',
+  thumbnail: base + '/atlas/art/' + place.slug + (place.id === 5 || place.id >= 7 ? '.svg' : '.webp'),
+}));
 ---
 <section class="atlas" aria-label="Capital City street and harbour atlas"
   data-map-image={base + '/atlas/capital-city.svg'} data-locations={JSON.stringify(locations)}>
@@ -24,8 +34,11 @@ const locations = [
     {locations.map((place) => (
       <li>
         <a href={place.href}>
-          <span class="number" aria-hidden="true">{place.id}</span>
-          <span><strong>{place.name}</strong><small>{place.text}</small></span>
+          <img class="card-thumbnail" src={place.thumbnail} width="640" height="360" alt="" loading="lazy" decoding="async"/>
+          <span class="card-body">
+            <span class="number" aria-hidden="true">{place.id}</span>
+            <span><strong>{place.name}</strong><small>{place.text}</small></span>
+          </span>
         </a>
       </li>
     ))}
@@ -59,7 +72,7 @@ const locations = [
     fit();
     for (const place of locations) {
       // Offset the two club icons in opposite directions so they never hide each other.
-      const anchor: [number, number] = place.id === 1 ? [40, 16] : place.id === 2 ? [-8, 16] : place.id === 3 ? [-22, 27] : [16, 16];
+      const anchor: [number, number] = place.id === 1 ? [40, 16] : place.id === 2 ? [-8, 16] : place.id === 3 ? [-22, 27] : place.id === 10 ? [28, 20] : [16, 16];
       const icon = L.divIcon({
         className: 'city-marker city-marker-' + place.id,
         html: '<span>' + place.id + '</span>',
@@ -116,18 +129,18 @@ const locations = [
   .location-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.65rem; list-style: none; margin: 0; padding: 0; }
   .location-list li { margin: 0; }
   .location-list a {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 0.6rem;
-    align-items: start;
-    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
     min-height: 100%;
     border: 1px solid #906a5a;
     border-radius: 0.35rem;
+    overflow: hidden;
     color: var(--ink);
     background: var(--panel);
     text-decoration: none;
   }
+  .location-list .card-thumbnail { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: 0; background: #334751; border-bottom: 1px solid #906a5a; }
+  .location-list .card-body { display: grid; grid-template-columns: auto 1fr; gap: 0.65rem; align-items: start; padding: 0.75rem; margin: 0; }
   .location-list strong { text-decoration: underline; text-underline-offset: 0.18em; }
   .location-list small { display: block; color: #e0ccc0; }
   .location-list a:hover, .location-list a:focus-visible { background: #472d47; outline: 2px solid #f6ba9a; }

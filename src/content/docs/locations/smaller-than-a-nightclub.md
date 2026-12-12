@@ -1,0 +1,24 @@
+---
+title: "Smaller Than a Nightclub"
+description: "A little room with a big fundraiser."
+sidebar:
+  order: 7
+---
+
+<div class="profile-lead profile-lead--locations">
+  <figure class="entry-art entry-art--scene">
+    <img src="/capital-city/atlas/art/smaller-than-a-nightclub.svg" width="640" height="360" alt="Provisional illustration of a narrow storefront with an amber club sign and people waiting at the door." decoding="async">
+    <figcaption>Provisional atlas illustration.</figcaption>
+  </figure>
+  <dl class="profile-facts" aria-label="At a glance">
+    <div><dt>Type</dt><dd>Small music venue</dd></div>
+    <div><dt>Story reference</dt><dd>The Anxious Population</dd></div>
+    <div><dt>Map placement</dt><dd>Illustrative</dd></div>
+  </dl>
+</div>
+
+A small club and café venue in Capital City. In [The Anxious Population](/capital-city/issues/the-anxious-population/), the Experiencers present **Come As You Are Live** here, a fundraiser for **Hands Off My Dopamine**. Inside, Andrew plays the song he wrote for the movement.
+
+Smaller Than a Nightclub is separate from the [Rock and Roll Nightclub](/capital-city/locations/rock-and-roll-nightclub/).
+
+[Find it on the map](/capital-city/map/).

@@ -81,8 +81,29 @@
 <path d="M951 770L983 749L1041 740L1064 755L1101 780L1104 804L1064 815L1020 836L982 828L952 820L940 788Z" fill="url(#park)"/>
 <path d="M1001 748h49v32h-49z" fill="#9a7061" stroke="#544448" stroke-width="2"/>
 </g>
+<g aria-hidden="true">
+<path d="M38 130 83 118 194 125 271 104 286 173 274 220 244 252 116 259 87 235 46 216Z" fill="#94a086" stroke="#526b62" stroke-width="3"/>
+<g fill="#526d5c" opacity=".78"><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(68 143) scale(1)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(96 150) scale(1.2)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(124 143) scale(1.4)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(152 150) scale(1.6)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(168 143) scale(1.8)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(196 150) scale(1)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(224 143) scale(1.2)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(252 150) scale(1.4)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(68 164) scale(1.6)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(96 171) scale(1.8)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(124 164) scale(1)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(152 171) scale(1.2)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(168 164) scale(1.4)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(196 171) scale(1.6)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(224 164) scale(1.8)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(252 171) scale(1)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(68 185) scale(1.2)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(96 192) scale(1.4)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(124 185) scale(1.6)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(152 192) scale(1.8)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(168 185) scale(1)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(196 192) scale(1.2)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(224 185) scale(1.4)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(252 192) scale(1.6)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(68 206) scale(1.8)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(96 213) scale(1)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(124 206) scale(1.2)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(152 213) scale(1.4)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(168 206) scale(1.6)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(196 213) scale(1.8)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(224 206) scale(1)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(252 213) scale(1.2)"/><path d="M0-14 6-2H3l7 8h-20l7-8h-3Z" transform="translate(68 227) scale(1.4)"/></g>
+<path d="M173 222c-3 41-69 29-67 65 2 25 19 37 14 52" stroke="#c8ac83" stroke-width="8" stroke-dasharray="2 6" stroke-linecap="round" fill="none"/>
+<path d="M55 328l55-24 111 4 26 91-105-5-40 17-62-27Z" fill="#ae9d77" stroke="#687967" stroke-width="2"/>
+<g fill="#a9755f" stroke="#6e6b52" stroke-width="1.4"><path d="m75 355 13-14 14 14zm51 13 15-18 18 18zm47-16 16-14 14 14zm30 25 13-14 14 14z"/></g>
+<path d="M377 224h35v28h-35Z" fill="#914f5e" stroke="#502f49" stroke-width="2"/><path d="M382 227h24" stroke="#df9d88" stroke-width="2"/>
+<g clip-path="url(#land)">
+<path d="M1116 321 1145 248 1164 180 1184 123 1183 41l177-8v334l-63 38-83-20-50-7Z" fill="#a5a286" opacity=".96"/>
+<g fill="none" stroke="#657e73" stroke-width="1.8" opacity=".65">
+<path d="M1110 353q124-71 87-166T1241 14M1125 369q137-88 109-176t74-179M1164 384q134-112 94-184t90-166M1192 402q135-86 106-189t62-121M1222 418q135-101 107-210t54-69M1255 425q133-116 99-193"/>
+</g>
+<path d="M1359 297q-168 45-140-45t14-108q-69-37-17-89" stroke="#d7bd92" stroke-width="8" fill="none"/>
+<path d="M1359 297q-168 45-140-45t14-108q-69-37-17-89" stroke="#775f61" stroke-width="1.6" stroke-dasharray="3 4" fill="none"/>
+<path d="M1208 79h42v22h-42zM1128 333h43v18h-43z" fill="#997261" stroke="#5a5258" stroke-width="2"/>
+<path d="M1203 78l26-15 27 15zm-81 255h55v5h-55z" fill="#725965"/>
+</g>
+<g fill="#364e4d" font-family="Georgia,serif" font-weight="bold" font-size="13" letter-spacing="2">
+<text x="79" y="235">WOODLAND</text><text x="59" y="390">TENT CAMP</text><text x="1210" y="284" transform="rotate(5 1210 284)">CITY HILLS</text>
+</g>
+</g>
 <g font-family="Georgia,serif" font-weight="bold" fill="#394648" font-size="16" letter-spacing="3">
-<text x="385" y="256" transform="rotate(-3 385 256)">DOWNTOWN</text><text x="74" y="497">WEST SIDE</text><text x="1175" y="480">EAST BANK</text><text x="453" y="711">WATERFRONT</text>
+<text x="452" y="255" transform="rotate(-3 452 255)">DOWNTOWN</text><text x="74" y="497">WEST SIDE</text><text x="1175" y="480">EAST BANK</text><text x="453" y="711">WATERFRONT</text>
 </g>
 <text x="561" y="834" fill="#d4dfc6" opacity=".66" font-family="Georgia,serif" font-style="italic" font-size="22" letter-spacing="8">C A P I T A L   H A R B O U R</text>
 <g transform="translate(85 56)">
@@ -91,5 +112,5 @@
 <text x="-27" y="7" fill="#f3db9a" font-size="31" font-family="Georgia,serif" font-weight="bold" letter-spacing="3">CAPITAL CITY</text>
 <text x="-24" y="29" fill="#efa98f" font-size="11" font-family="monospace" letter-spacing="3">STREET &amp; HARBOUR ATLAS</text>
 </g>
-<g transform="translate(1246 105)" stroke="#584738" fill="#f5dcaa"><circle r="29" stroke-width="2"/><path d="M0-21L6 8L0 4l-6 4Z" fill="#713f49"/><path d="M-17 0H17M0 13v9"/><text x="0" y="-36" text-anchor="middle" stroke="none" fill="#392f38" font-family="Georgia,serif" font-weight="bold" font-size="13">N</text></g>
+<g transform="translate(1310 61)" stroke="#584738" fill="#f5dcaa"><circle r="29" stroke-width="2"/><path d="M0-21L6 8L0 4l-6 4Z" fill="#713f49"/><path d="M-17 0H17M0 13v9"/><text x="0" y="-36" text-anchor="middle" stroke="none" fill="#392f38" font-family="Georgia,serif" font-weight="bold" font-size="13">N</text></g>
 </svg>
