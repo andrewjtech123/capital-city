@@ -7,8 +7,8 @@ sidebar:
 
 <div class="profile-lead profile-lead--locations">
   <figure class="entry-art entry-art--scene">
-    <img src="/capital-city/atlas/art/smaller-than-a-nightclub.svg" width="640" height="360" alt="Provisional illustration of a narrow storefront with an amber club sign and people waiting at the door." decoding="async">
-    <figcaption>Provisional atlas illustration.</figcaption>
+    <img src="/capital-city/atlas/art/smaller-than-a-nightclub.webp" width="640" height="360" alt="People queue at the neon-lit entrance to Smaller Than a Nightclub." decoding="async">
+    <figcaption>The exterior in <a href="/capital-city/issues/the-anxious-population/">The Anxious Population</a> (Vol. 3, Issue 1, “The Tape Was Still Running”).</figcaption>
   </figure>
   <dl class="profile-facts" aria-label="At a glance">
     <div><dt>Type</dt><dd>Small music venue</dd></div>

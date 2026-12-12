@@ -7,13 +7,13 @@ sidebar:
 
 <div class="profile-lead profile-lead--locations">
   <figure class="entry-art entry-art--scene">
-    <img src="/capital-city/atlas/art/come-as-you-are-woods.svg" width="640" height="360" alt="Provisional illustration of tall fir trees and a lamplit clearing in the Capital City woods." decoding="async">
-    <figcaption>Provisional atlas illustration.</figcaption>
+    <img src="/capital-city/atlas/art/come-as-you-are-woods.webp" width="640" height="360" alt="Two arrivals approach a lantern-lit gathering beside a Come As You Are sign in the woods." decoding="async">
+    <figcaption>The forest gathering in Volume One, Issue 3 (“Come As You Are”).</figcaption>
   </figure>
   <dl class="profile-facts" aria-label="At a glance">
     <div><dt>Type</dt><dd>Woods and gathering place</dd></div>
     <div><dt>Nearby</dt><dd>Experiencers Tent City</dd></div>
-    <div><dt>Map placement</dt><dd>Illustrative</dd></div>
+    <div><dt>Seen in</dt><dd>Volume One, Issue 3</dd></div>
   </dl>
 </div>
 

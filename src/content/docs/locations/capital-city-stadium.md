@@ -1,10 +1,10 @@
 ---
 title: "Capital City Stadium"
-description: "A provisional entry for the city’s stadium."
+description: "Sports stadium and Wig Out venue in Capital City."
 sidebar:
   order: 5
 ---
 
-<div class="profile-lead profile-lead--locations"><figure class="entry-art entry-art--scene"><img src="/capital-city/atlas/art/capital-city-stadium.svg" width="640" height="601" alt="Illustrated atlas crop centred on the stadium district." decoding="async"><figcaption>Atlas illustration. Stadium placement is provisional.</figcaption></figure><dl class="profile-facts" aria-label="At a glance"><div><dt>Type</dt><dd>Stadium</dd></div><div><dt>Map status</dt><dd>Provisional landmark</dd></div></dl></div>
+<div class="profile-lead profile-lead--locations"><figure class="entry-art entry-art--scene"><img src="/capital-city/atlas/art/capital-city-stadium.webp" width="640" height="360" alt="Colourful Wigs crowd the approach to the flag-lined Capital City Stadium." decoding="async"><figcaption>The stadium exterior at Wig Out in Volume One, Issue 2 (“Same Saturday”).</figcaption></figure><dl class="profile-facts" aria-label="At a glance"><div><dt>Type</dt><dd>Stadium</dd></div><div><dt>Event</dt><dd>Wig Out</dd></div><div><dt>Map status</dt><dd>Exact position provisional</dd></div></dl></div>
 
-The stadium is a landmark on the Capital City map. Its map marker is provisional; its exact position and any issue references will be added when they can be sourced.
+The city’s sports stadium hosts Wig Out in Volume One, Issue 2. In “Same Saturday,” the Wigs arrive early outside the gates. The panel establishes the venue; the atlas pin is illustrative.

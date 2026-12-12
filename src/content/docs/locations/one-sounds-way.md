@@ -7,8 +7,8 @@ sidebar:
 
 <div class="profile-lead profile-lead--locations">
   <figure class="entry-art entry-art--scene">
-    <img src="/capital-city/atlas/art/one-sounds-way.svg" width="640" height="360" alt="Provisional illustration of a mid-century hillside home with glowing windows and a winding driveway." decoding="async">
-    <figcaption>Provisional atlas illustration.</figcaption>
+    <img src="/capital-city/atlas/art/one-sounds-way.webp" width="640" height="360" alt="Two detectives approach a modern hillside house with glowing windows, next to a One Sounds Way sign." decoding="async">
+    <figcaption>Brian Nilsson’s home in <a href="/capital-city/issues/the-first-lead/">The First Lead</a> (Vol. 2, Issue 2).</figcaption>
   </figure>
   <dl class="profile-facts" aria-label="At a glance">
     <div><dt>Type</dt><dd>Residence</dd></div>
@@ -17,6 +17,6 @@ sidebar:
   </dl>
 </div>
 
-**One Sounds Way** is Brian Nilsson’s place in [Capital City Hills](/capital-city/locations/capital-city-hills/). It appears at the start of [The First Lead](/capital-city/issues/the-first-lead/). The address belongs to the story; the exterior illustration and the exact map position are provisional.
+**One Sounds Way** is Brian Nilsson’s place in [Capital City Hills](/capital-city/locations/capital-city-hills/). It appears at the start of [The First Lead](/capital-city/issues/the-first-lead/). The comic shows the exterior as Nero and Wesson arrive. Its exact map position is illustrative.
 
 [Find it on the map](/capital-city/map/).

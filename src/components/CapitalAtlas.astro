@@ -16,7 +16,7 @@ const locations = [
 ].map((place) => ({
   ...place,
   href: base + '/locations/' + place.slug + '/',
-  thumbnail: base + '/atlas/art/' + place.slug + (place.id === 5 || place.id >= 7 ? '.svg' : '.webp'),
+  thumbnail: base + '/atlas/art/' + place.slug + (place.slug === 'experiencers-tent-city' ? '.svg' : '.webp'),
 }));
 ---
 <section class="atlas" aria-label="Capital City street and harbour atlas"
