@@ -18,7 +18,11 @@ export default defineConfig({
           { label: 'Explore the map', slug: 'map' },
           { label: 'Music', slug: 'music' },
         ] },
-        { label: 'People', autogenerate: { directory: 'characters' } },
+        { label: 'People', items: [
+          { label: 'Enabler Records artist roster', slug: 'artists' },
+          { label: 'Characters', autogenerate: { directory: 'characters' } },
+          { label: 'Artist profiles', collapsed: true, autogenerate: { directory: 'artists' } },
+        ] },
         { label: 'Places', autogenerate: { directory: 'locations' } },
         { label: 'Issue guide', autogenerate: { directory: 'issues' } },
         { label: 'Songs', autogenerate: { directory: 'songs' } },

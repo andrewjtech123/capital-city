@@ -93,3 +93,27 @@
   color: var(--sl-color-gray-2);
   border-top: 1px solid var(--sl-color-gray-5);
 }
+
+/* Artist directory: the label's official art, with the bios a tap away. */
+.sl-markdown-content .artist-roster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr));
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 1.75rem;
+  gap: 1rem;
+}
+.sl-markdown-content .artist-roster-grid > li { margin: 0; }
+.artist-roster-grid a {
+  display: block;
+  height: 100%;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: .55rem;
+  overflow: hidden;
+  text-decoration: none;
+  background: var(--sl-color-bg-nav);
+}
+.artist-roster-grid a:hover, .artist-roster-grid a:focus-visible { border-color: var(--sl-color-accent); }
+.artist-roster-grid img { display: block; width: 100%; aspect-ratio: 410 / 265; object-fit: cover; height: auto; }
+.artist-roster-grid span { display: block; padding: .65rem .75rem .75rem; }
+.artist-roster-grid small { display: block; color: var(--sl-color-gray-2); }
