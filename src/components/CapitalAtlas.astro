@@ -59,7 +59,7 @@ const locations = [
     fit();
     for (const place of locations) {
       // Offset the two club icons in opposite directions so they never hide each other.
-      const anchor: [number, number] = place.id === 1 ? [40, 16] : place.id === 2 ? [-8, 16] : [16, 16];
+      const anchor: [number, number] = place.id === 1 ? [40, 16] : place.id === 2 ? [-8, 16] : place.id === 3 ? [-22, 27] : [16, 16];
       const icon = L.divIcon({
         className: 'city-marker city-marker-' + place.id,
         html: '<span>' + place.id + '</span>',
@@ -141,6 +141,7 @@ const locations = [
   .atlas :global(.city-marker-1::after), .atlas :global(.city-marker-2::before) { content: ''; position: absolute; top: 15px; width: 8px; border-top: 2px solid #fff2d0; }
   .atlas :global(.city-marker-1::after) { left: 32px; }
   .atlas :global(.city-marker-2::before) { right: 32px; }
+  .atlas :global(.city-marker-3::before) { content: ''; position: absolute; right: 32px; top: 15px; width: 24px; border-top: 2px solid #fff2d0; transform: rotate(-26deg); transform-origin: right center; }
   .atlas :global(.city-marker:focus-visible span) { outline: 3px solid #fff; outline-offset: 2px; }
   .atlas :global(.leaflet-popup-content p) { margin: 0.5rem 0; }
 </style>
