@@ -1,0 +1,146 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const locations = [
+  { id: 1, slug: 'rock-and-roll-nightclub', name: 'Rock and Roll Nightclub', x: 489, y: 422, text: 'Andrew’s stage, directly across from the Marquee.' },
+  { id: 2, slug: 'the-marquee', name: 'The Marquee', x: 547, y: 422, text: 'The Enabler’s big room and the Volume Two holiday concert venue.' },
+  { id: 3, slug: 'zed-tower', name: 'Zed Tower', x: 680, y: 390, text: 'Zed’s Capital City headquarters.' },
+  { id: 4, slug: 'good-doctor-pharmaceuticals', name: 'Good Doctor Pharmaceuticals', x: 270, y: 600, text: 'The clinic and facility Nero and Wesson investigate.' },
+  { id: 5, slug: 'capital-city-stadium', name: 'Capital City Stadium', x: 706, y: 188, text: 'The city’s stadium. Its exact location is provisional.' },
+  { id: 6, slug: 'z-island', name: 'Z Island', x: 1027, y: 763, text: 'An offshore island first seen in House Call. Its exact position is provisional.' },
+].map((place) => ({ ...place, href: base + '/locations/' + place.slug + '/' }));
+---
+<section class="atlas" aria-label="Capital City street and harbour atlas"
+  data-map-image={base + '/atlas/capital-city.svg'} data-locations={JSON.stringify(locations)}>
+  <div class="atlas-frame">
+    <div class="canvas" aria-label="Interactive map of Capital City. Use the location list below for direct links.">
+      <img src={base + '/atlas/capital-city.svg'} width="1360" height="900" alt="Illustrated schematic of Capital City streets and harbour"/>
+    </div>
+  </div>
+  <div class="tools">
+    <p>Drag to explore. Use + and − to zoom, or tap a numbered pin.</p>
+    <button type="button" data-fit hidden>Fit whole map</button>
+  </div>
+  <ol class="location-list" aria-label="Map locations">
+    {locations.map((place) => (
+      <li>
+        <a href={place.href}>
+          <span class="number" aria-hidden="true">{place.id}</span>
+          <span><strong>{place.name}</strong><small>{place.text}</small></span>
+        </a>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<script>
+  import L from 'leaflet';
+  import 'leaflet/dist/leaflet.css';
+  const width = 1360;
+  const height = 900;
+  const bounds = L.latLngBounds([0, 0], [height, width]);
+  for (const atlas of document.querySelectorAll<HTMLElement>('.atlas[data-map-image]')) {
+    const canvas = atlas.querySelector<HTMLElement>('.canvas');
+    if (!canvas || !atlas.dataset.mapImage || !atlas.dataset.locations) continue;
+    const locations = JSON.parse(atlas.dataset.locations) as {
+      id: number; name: string; x: number; y: number; text: string; href: string;
+    }[];
+    canvas.querySelector('img')?.remove();
+    const map = L.map(canvas, {
+      crs: L.CRS.Simple,
+      minZoom: -5,
+      maxZoom: 3,
+      zoomSnap: 0.25,
+      scrollWheelZoom: false,
+      maxBounds: bounds.pad(0.35),
+      maxBoundsViscosity: 0.7,
+    });
+    L.imageOverlay(atlas.dataset.mapImage, bounds, { alt: 'Capital City street and harbour atlas' }).addTo(map);
+    const fit = () => map.fitBounds(bounds, { animate: false, padding: [12, 12] });
+    fit();
+    for (const place of locations) {
+      // Offset the two club icons in opposite directions so they never hide each other.
+      const anchor: [number, number] = place.id === 1 ? [40, 16] : place.id === 2 ? [-8, 16] : [16, 16];
+      const icon = L.divIcon({
+        className: 'city-marker city-marker-' + place.id,
+        html: '<span>' + place.id + '</span>',
+        iconSize: [32, 32],
+        iconAnchor: anchor,
+        popupAnchor: [16 - anchor[0], -17],
+      });
+      const popup = document.createElement('div');
+      const title = document.createElement('strong');
+      title.textContent = place.name;
+      const body = document.createElement('p');
+      body.textContent = place.text;
+      const link = document.createElement('a');
+      link.href = place.href;
+      link.textContent = 'Read the wiki entry →';
+      popup.append(title, body, link);
+      const marker = L.marker([height - place.y, place.x], { icon, title: place.name, alt: place.name })
+        .bindPopup(popup, { maxWidth: 230 })
+        .addTo(map);
+      marker.getElement()?.setAttribute('aria-label', place.name);
+    }
+    const reset = atlas.querySelector<HTMLButtonElement>('[data-fit]');
+    if (reset) {
+      reset.hidden = false;
+      reset.addEventListener('click', () => {
+        map.closePopup();
+        fit();
+      });
+    }
+  }
+</script>
+
+<style>
+  .atlas { --ink: #f9e7ba; --panel: #202b34; --rose: #a23b65; }
+  .atlas-frame {
+    border: 1px solid #906a5a;
+    border-radius: 0.55rem;
+    padding: 0.35rem;
+    background: #2b2430;
+  }
+  .canvas {
+    margin: 0;
+    width: 100%;
+    height: clamp(20rem, 58vw, 40rem);
+    background: #243f48;
+    overflow: hidden;
+    border-radius: 0.25rem;
+    isolation: isolate;
+  }
+  .canvas > img { width: 100%; height: 100%; object-fit: contain; }
+  .tools { display: flex; align-items: center; flex-wrap: wrap; gap: 0.45rem 0.85rem; margin-block: 0.65rem 1rem; }
+  .tools p { margin: 0; font-size: 0.85rem; }
+  .tools button { margin: 0; border: 1px solid currentColor; border-radius: 0.25rem; background: transparent; color: inherit; padding: 0.35rem 0.65rem; cursor: pointer; }
+  .location-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 0.65rem; list-style: none; margin: 0; padding: 0; }
+  .location-list li { margin: 0; }
+  .location-list a {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.6rem;
+    align-items: start;
+    padding: 0.75rem;
+    min-height: 100%;
+    border: 1px solid #906a5a;
+    border-radius: 0.35rem;
+    color: var(--ink);
+    background: var(--panel);
+    text-decoration: none;
+  }
+  .location-list strong { text-decoration: underline; text-underline-offset: 0.18em; }
+  .location-list small { display: block; color: #e0ccc0; }
+  .location-list a:hover, .location-list a:focus-visible { background: #472d47; outline: 2px solid #f6ba9a; }
+  .number, .atlas :global(.city-marker span) {
+    width: 2rem; height: 2rem; display: grid; place-items: center;
+    color: #fff2d0; background: var(--rose); border: 2px solid #ffe8ae; border-radius: 50%;
+    font-family: ui-monospace, monospace; font-size: 1rem; font-weight: 800;
+    line-height: 1; margin: 0;
+  }
+  .atlas :global(.city-marker span) { box-shadow: 0 2px 5px #10141b; }
+  .atlas :global(.city-marker-1::after), .atlas :global(.city-marker-2::before) { content: ''; position: absolute; top: 15px; width: 8px; border-top: 2px solid #fff2d0; }
+  .atlas :global(.city-marker-1::after) { left: 32px; }
+  .atlas :global(.city-marker-2::before) { right: 32px; }
+  .atlas :global(.city-marker:focus-visible span) { outline: 3px solid #fff; outline-offset: 2px; }
+  .atlas :global(.leaflet-popup-content p) { margin: 0.5rem 0; }
+</style>
