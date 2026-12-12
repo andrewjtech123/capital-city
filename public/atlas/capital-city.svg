@@ -113,4 +113,4 @@
 <text x="-24" y="29" fill="#efa98f" font-size="11" font-family="monospace" letter-spacing="3">STREET &amp; HARBOUR ATLAS</text>
 </g>
 <g transform="translate(1310 61)" stroke="#584738" fill="#f5dcaa"><circle r="29" stroke-width="2"/><path d="M0-21L6 8L0 4l-6 4Z" fill="#713f49"/><path d="M-17 0H17M0 13v9"/><text x="0" y="-36" text-anchor="middle" stroke="none" fill="#392f38" font-family="Georgia,serif" font-weight="bold" font-size="13">N</text></g>
-</svg>
+<path d="M527 838l24-16 36-9 33 8 24 16-16 16-41 9-42-8z" fill="#c4b087" stroke="#203b3c" stroke-width="5"/><path d="M557 833h42v14h-42z" fill="#676458" stroke="#203b3c" stroke-width="2"/></svg>
