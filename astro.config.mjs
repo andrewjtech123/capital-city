@@ -16,6 +16,7 @@ export default defineConfig({
           { label: 'Welcome', link: '/' },
           { label: 'Reading order', slug: 'reading-order' },
           { label: 'Explore the map', slug: 'map' },
+          { label: 'Métro map', slug: 'metro' },
           { label: 'Music', slug: 'music' },
         ] },
         { label: 'People', items: [

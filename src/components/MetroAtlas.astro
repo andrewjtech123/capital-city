@@ -1,0 +1,350 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const stations = [
+  {
+    "id": "woodland-gate",
+    "name": "Woodland Gate",
+    "lines": [
+      "1"
+    ],
+    "xy": [
+      85,
+      140
+    ],
+    "label": [
+      0,
+      -23
+    ],
+    "dest": [
+      [
+        "Come As You Are Woods",
+        "come-as-you-are-woods"
+      ],
+      [
+        "Experiencers Tent City",
+        "experiencers-tent-city"
+      ]
+    ],
+    "note": "Walk onward from the city edge; neither woodland landmark has its own station."
+  },
+  {
+    "id": "side-street",
+    "name": "Side Street",
+    "lines": [
+      "1"
+    ],
+    "xy": [
+      220,
+      220
+    ],
+    "label": [
+      0,
+      -23
+    ],
+    "dest": [
+      [
+        "Smaller Than a Nightclub",
+        "smaller-than-a-nightclub"
+      ]
+    ],
+    "note": "The little venue with the big fundraiser."
+  },
+  {
+    "id": "club-row",
+    "name": "Club Row",
+    "lines": [
+      "1",
+      "2"
+    ],
+    "xy": [
+      365,
+      220
+    ],
+    "label": [
+      0,
+      -26
+    ],
+    "dest": [
+      [
+        "Rock and Roll Nightclub",
+        "rock-and-roll-nightclub"
+      ],
+      [
+        "The Marquee",
+        "the-marquee"
+      ]
+    ],
+    "note": "One stop for both clubs. They face each other across the street."
+  },
+  {
+    "id": "tower-square",
+    "name": "Tower Square",
+    "lines": [
+      "1"
+    ],
+    "xy": [
+      525,
+      220
+    ],
+    "label": [
+      0,
+      -23
+    ],
+    "dest": [
+      [
+        "Zed Tower",
+        "zed-tower"
+      ]
+    ],
+    "note": "For Zed’s Capital City headquarters."
+  },
+  {
+    "id": "stadium",
+    "name": "Stadium",
+    "lines": [
+      "1"
+    ],
+    "xy": [
+      635,
+      140
+    ],
+    "label": [
+      0,
+      -23
+    ],
+    "dest": [
+      [
+        "Capital City Stadium",
+        "capital-city-stadium"
+      ]
+    ],
+    "note": "For the city’s stadium."
+  },
+  {
+    "id": "hills-gate",
+    "name": "Hills Gate",
+    "lines": [
+      "1"
+    ],
+    "xy": [
+      785,
+      140
+    ],
+    "label": [
+      0,
+      -23
+    ],
+    "dest": [
+      [
+        "Capital City Hills",
+        "capital-city-hills"
+      ],
+      [
+        "One Sounds Way",
+        "one-sounds-way"
+      ],
+      [
+        "Zed’s Mansion",
+        "zeds-mansion"
+      ]
+    ],
+    "note": "The line ends at the foot of the hills. The district is a walk connection; One Sounds Way and Zed’s estate are not transit stops."
+  },
+  {
+    "id": "west-works",
+    "name": "West Works",
+    "lines": [
+      "2"
+    ],
+    "xy": [
+      80,
+      365
+    ],
+    "label": [
+      0,
+      33
+    ],
+    "dest": [
+      [
+        "Good Doctor Pharmaceuticals",
+        "good-doctor-pharmaceuticals"
+      ]
+    ],
+    "note": "A city stop near the clinic and facility."
+  },
+  {
+    "id": "parish-steps",
+    "name": "Parish Steps",
+    "lines": [
+      "2"
+    ],
+    "xy": [
+      220,
+      365
+    ],
+    "label": [
+      0,
+      33
+    ],
+    "dest": [
+      [
+        "Church Basement",
+        "church-basement"
+      ]
+    ],
+    "note": "Walk to the Lone Wolf Pack’s weekly meeting room. The church’s location is provisional."
+  },
+  {
+    "id": "freight-docks",
+    "name": "Freight Docks",
+    "lines": [
+      "2",
+      "F"
+    ],
+    "xy": [
+      510,
+      365
+    ],
+    "label": [
+      0,
+      34
+    ],
+    "dest": [
+      [
+        "Freight District",
+        "freight-district"
+      ]
+    ],
+    "note": "For the working waterfront. Sites mentioned in after-hours music lore are not public stops."
+  },
+  {
+    "id": "blacktross",
+    "name": "Blacktross",
+    "lines": [
+      "F"
+    ],
+    "xy": [
+      715,
+      420
+    ],
+    "label": [
+      0,
+      34
+    ],
+    "dest": [
+      [
+        "Blacktross",
+        "blacktross"
+      ]
+    ],
+    "note": "A schematic harbour ferry connection from Freight Docks to the island landing, not a Métro station or a claim of public access to the jail."
+  }
+];
+const routes = [
+  { id:'1', name:'Cross-City', color:'#f8ae56', d:'M85 140 H140 L220 220 H525 L605 140 H785', stops:['woodland-gate','side-street','club-row','tower-square','stadium','hills-gate'] },
+  { id:'2', name:'Harbour', color:'#65d6b3', d:'M80 365 H220 L365 220 L510 365', stops:['west-works','parish-steps','club-row','freight-docks'] },
+  { id:'F', name:'Ferry connection', color:'#8ccbf7', d:'M510 365 H660 L715 420', stops:['freight-docks','blacktross'] },
+];
+const place = (slug) => base + '/locations/' + slug + '/';
+---
+<section class="metro" aria-label="Capital City Métro schematic" data-metro>
+  <div class="metro-brand" aria-hidden="true"><span class="metro-mark">M</span><div><strong>Capital City Métro</strong><small>THE UNDERLINE · NETWORK DIAGRAM</small></div></div>
+  <p class="metro-tip">Select a station for landmarks. On a phone, swipe sideways to see the whole diagram, or use the station list below.</p>
+  <div class="route-switch" role="group" aria-label="Highlight a route" hidden>
+    <button type="button" data-route-button="all" aria-pressed="true">All routes</button>
+    {routes.map((r) => <button type="button" data-route-button={r.id} aria-pressed="false"><span class="route-chip" style={'--route:' + r.color}>{r.id}</span>{r.name}</button>)}
+  </div>
+  <div class="map-window" tabindex="0" aria-label="Scrollable subway diagram">
+    <svg viewBox="0 0 870 500" width="870" height="500" aria-labelledby="metro-svg-title metro-svg-desc">
+      <title id="metro-svg-title">The Underline transit diagram</title>
+      <desc id="metro-svg-desc">Two Montréal-inspired fictional Métro lines meet at Club Row. A dotted ferry link runs from Freight Docks to the island of Blacktross.</desc>
+      <defs>
+        <pattern id="metro-grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M0 0h25v25" fill="none" stroke="#705775" opacity=".24"/></pattern>
+        <pattern id="metro-water" width="26" height="13" patternUnits="userSpaceOnUse"><path d="M0 8q6-4 13 0t13 0" stroke="#83b8c6" opacity=".22" fill="none"/></pattern>
+      </defs>
+      <path d="M0 0h870v500H0z" fill="#18192a"/><path d="M0 0h870v500H0z" fill="url(#metro-grid)"/>
+      <path d="M520 500V411l56-65h294v154z" fill="#172d3c"/>
+      <path d="M520 500V411l56-65h294v154z" fill="url(#metro-water)"/>
+      <text class="zone" x="74" y="75">NORTHWEST</text><text class="zone" x="334" y="119">CITY CENTRE</text>
+      <text class="zone" x="703" y="86">EAST BANK</text><text class="zone" x="625" y="483">CAPITAL HARBOUR</text>
+      {routes.map(r => <path class:list={['rail', { ferry: r.id === 'F' }]} data-route-node={r.id} d={r.d} stroke={r.color} fill="none" />)}
+      {stations.map(s => <a class="stop-node" data-stop-lines={s.lines.join(' ')} href={'#metro-' + s.id} aria-label={s.name + ' station details'}>
+         <g transform={'translate(' + s.xy.join(' ') + ')'}>
+          <circle r="18" fill="transparent"/>{s.lines.length > 1 ? <circle class="interchange" r="11" /> : <circle class="station" r="7" />}
+          <text x={s.label[0]} y={s.label[1]} text-anchor="middle">{s.name}</text>
+         </g></a>)}
+      <g aria-hidden="true" transform="translate(45 167)"><rect width="27" height="24" rx="5" fill="#f8ae56"/><text class="line-number" x="13.5" y="17">1</text></g>
+      <g aria-hidden="true" transform="translate(40 324)"><rect width="27" height="24" rx="5" fill="#65d6b3"/><text class="line-number" x="13.5" y="17">2</text></g>
+      <g aria-hidden="true" transform="translate(622 378)"><rect width="27" height="24" rx="5" fill="#8ccbf7"/><text class="line-number" x="13.5" y="17">F</text></g>
+    </svg>
+  </div>
+  <ul class="legend" aria-label="Map legend">
+    {routes.map(r => <li><span class="route-chip" style={'--route:' + r.color}>{r.id}</span>{r.name}</li>)}
+    <li><span class="legend-transfer" aria-hidden="true"></span>Transfer or connection</li>
+  </ul>
+  <h2 id="metro-stations">Station and connection guide</h2>
+  <div class="station-guide" aria-labelledby="metro-stations">
+    {stations.map(s => <section class="station-card" id={'metro-' + s.id} data-stop-card data-stop-lines={s.lines.join(' ')} tabindex="-1">
+      <div class="station-heading">
+        <h3>{s.name}</h3>
+        <div aria-label={'Routes ' + s.lines.join(', ')}>{s.lines.map((id) => <span class="route-chip" style={'--route:' + routes.find(r => r.id === id)?.color}>{id}</span>)}</div>
+      </div>
+      <p>{s.note}</p>
+      <ul>{s.dest.map(([name, slug]) => <li><a href={place(slug)}>{name}</a></li>)}</ul>
+    </section>)}
+    <section class="station-card off-network" id="metro-z-island"><div class="station-heading"><h3>Z Island</h3><div class="off-label">Off network</div></div><p>No public Métro stop or standard ferry service. It is distinct from Blacktross.</p><ul><li><a href={place('z-island')}>Z Island atlas entry</a></li></ul></section>
+  </div>
+</section>
+
+<script>
+  for (const metro of document.querySelectorAll<HTMLElement>('[data-metro]')) {
+    const controls = metro.querySelector<HTMLElement>('.route-switch');
+    if (!controls) continue;
+    controls.hidden = false;
+    for (const button of controls.querySelectorAll<HTMLButtonElement>('[data-route-button]')) {
+      button.addEventListener('click', () => {
+        const route = button.dataset.routeButton ?? 'all';
+        for (const other of controls.querySelectorAll<HTMLButtonElement>('[data-route-button]')) {
+          other.setAttribute('aria-pressed', String(other === button));
+        }
+        for (const path of metro.querySelectorAll<SVGPathElement>('[data-route-node]')) {
+          path.classList.toggle('is-muted', route !== 'all' && path.dataset.routeNode !== route);
+        }
+        for (const stop of metro.querySelectorAll<SVGElement>('.stop-node')) {
+          stop.classList.toggle('is-muted', route !== 'all' && !(stop.getAttribute('data-stop-lines') ?? '').split(' ').includes(route));
+        }
+      });
+    }
+  }
+</script>
+
+<style>
+  .metro{--cream:#fff0d4;--muted:#e0cbe0;--frame:#765a73}
+  .metro-brand{display:flex;align-items:center;gap:.85rem;padding:1rem;background:#282036;border:1px solid var(--frame);border-radius:.7rem;color:var(--cream)}
+  .metro-brand strong,.metro-brand small{display:block}.metro-brand strong{font-size:clamp(1.15rem,4vw,1.65rem);line-height:1.25}.metro-brand small{font-size:.68rem;letter-spacing:.12em;color:#ead1b9;font-weight:700;margin-top:.27rem}
+  .metro-mark{width:2.65rem;height:2.65rem;flex:none;display:grid;place-items:center;border-radius:.4rem;background:#f8ae56;color:#21152a;font-size:1.85rem;font-weight:850}
+  .metro-tip{font-size:.88rem;margin:.7rem 0}
+  .route-switch:not([hidden]),.legend{display:flex;flex-wrap:wrap;gap:.45rem .85rem;align-items:center}
+  .route-switch button{display:inline-flex;gap:.32rem;align-items:center;min-height:2.65rem;padding:.2rem .62rem;border-radius:.4rem;border:1px solid var(--frame);color:var(--cream);background:#282036;font:inherit;font-size:.79rem;font-weight:700;cursor:pointer}
+  .route-switch button[aria-pressed=true]{border-color:#ffca86;background:#47304c;box-shadow:inset 0 -2px #ffca86}
+  .map-window{overflow-x:auto;background:#18192a;border:1px solid var(--frame);border-radius:.5rem;margin:.7rem 0;scrollbar-color:#a37a94 #221d30}
+  .map-window svg{width:100%;min-width:42rem;height:auto;display:block;max-width:none}
+  .rail{stroke-width:10;stroke-linejoin:round;stroke-linecap:round;transition:opacity .16s}.ferry{stroke-dasharray:6 13;stroke-width:7}
+  .is-muted{opacity:.25}.stop-node.is-muted:focus-visible,.stop-node.is-muted:hover{opacity:1}
+  .zone{fill:#b9a2bd;font-size:11px;letter-spacing:2.5px;font-weight:700}
+  .line-number{fill:#21152a;font-size:15px;font-weight:900;text-anchor:middle}
+  .station,.interchange{fill:#ffefd5;stroke:#21182a;stroke-width:2.7}
+  .interchange{stroke:#fff0d4;fill:#282039;stroke-width:4}
+  .stop-node text{font-size:15px;font-weight:760;fill:#fff0e0;paint-order:stroke;stroke:#171829;stroke-width:4;stroke-linejoin:round;text-decoration:none}
+  .stop-node:focus-visible,.stop-node:hover{text-decoration:none;outline:none}
+  .stop-node:hover .station,.stop-node:focus-visible .station,.stop-node:focus-visible .interchange,.stop-node:hover .interchange{fill:#fff;stroke:#ee83b8;stroke-width:4}
+  .legend{list-style:none;padding:0;margin:.6rem 0 .9rem;font-size:.82rem}.legend li:where(:not(:first-child)){margin-top:0}.legend li{display:inline-flex;align-items:center;gap:.35rem}
+  .route-chip,.legend-transfer{display:inline-grid;place-items:center;min-width:1.35rem;height:1.35rem;box-sizing:border-box;border-radius:.24rem;color:#20142a;background:var(--route);font-size:.75rem;font-weight:850;line-height:1}
+  .legend-transfer{border:2px solid #f8dfc0;background:#282036;border-radius:100%;min-width:.9rem;height:.9rem}
+  .station-guide{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14.5rem),1fr));gap:.65rem;margin-top:.65rem}
+  .station-card{border:1px solid var(--frame);border-radius:.55rem;background:#282036;padding:.8rem;color:var(--cream);scroll-margin-top:4.5rem}
+  .station-card:target{border-color:#ffca86;box-shadow:0 0 0 2px #ffca86}
+  .station-heading{display:flex;gap:.45rem;align-items:center;justify-content:space-between}.station-heading div{display:flex;gap:.22rem;flex:none}
+  .station-card h3{margin:0;font-size:1rem;color:var(--cream)}.station-card p{font-size:.83rem;margin:.42rem 0;color:var(--muted)}.station-card ul{padding-left:1.1rem;margin:.35rem 0 0;font-size:.84rem}.station-card a{color:#ffcd91}.off-label{text-transform:uppercase;letter-spacing:.07em;font-size:.59rem;color:#f6c0da;font-weight:800}
+  @media(prefers-reduced-motion:reduce){.rail{transition:none}}
+</style>
