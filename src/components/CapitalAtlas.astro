@@ -15,10 +15,11 @@ const locations = [
   { id: 12, slug: "one-sounds-way", name: "One Sounds Way", x: 1145, y: 339, text: "Brian Nilsson’s home in Capital City Hills." },
   { id: 13, slug: "freight-district", name: "Freight District", x: 690, y: 690, text: "Cargo piers, label inventory, and after-hours rehearsal rooms." },
   { id: 14, slug: "blacktross", name: "Blacktross", x: 578, y: 835, text: "Capital City’s offshore jail, separate from Z Island." },
+  { id: 15, slug: "church-basement", name: "Church Basement", x: 287, y: 469, text: "The Lone Wolf Pack’s weekly meeting room. Location is provisional." },
 ].map((place) => ({
   ...place,
   href: base + '/locations/' + place.slug + '/',
-  thumbnail: base + '/atlas/art/' + place.slug + (['experiencers-tent-city', 'blacktross'].includes(place.slug) ? '.svg' : '.webp'),
+  thumbnail: base + '/atlas/art/' + place.slug + (['experiencers-tent-city', 'blacktross', 'church-basement'].includes(place.slug) ? '.svg' : '.webp'),
 }));
 ---
 <section class="atlas" aria-label="Capital City street and harbour atlas"

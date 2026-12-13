@@ -24,6 +24,7 @@ export default defineConfig({
           { label: 'Artist profiles', collapsed: true, autogenerate: { directory: 'artists' } },
         ] },
         { label: 'Places', autogenerate: { directory: 'locations' } },
+        { label: 'Groups', autogenerate: { directory: 'groups' } },
         { label: 'Issue guide', items: [
           { label: 'All issues', slug: 'issues' },
           { label: 'Free sampler: No Backup', slug: 'issues/no-backup' },

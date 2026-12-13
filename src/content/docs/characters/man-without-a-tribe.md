@@ -21,4 +21,4 @@ At the café, his cowboy hat and the sticker on his laptop are the first clues t
 
 ## See also
 
-[Civic Static](/capital-city/characters/civic-static/) · [Lydia](/capital-city/characters/lydia/)
+[Civic Static](/capital-city/characters/civic-static/) · [Lydia](/capital-city/characters/lydia/) · [Lone Wolf Pack](/capital-city/groups/lone-wolf-pack/)

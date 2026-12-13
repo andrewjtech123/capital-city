@@ -23,4 +23,4 @@ See [Civic Static’s artist entry](/capital-city/artists/civic-static/) for his
 
 ## See also
 
-[Lil Shit](/capital-city/characters/lil-shit/) · [Man Without a Tribe](/capital-city/characters/man-without-a-tribe/)
+[Lil Shit](/capital-city/characters/lil-shit/) · [Man Without a Tribe](/capital-city/characters/man-without-a-tribe/) · [Lone Wolf Pack](/capital-city/groups/lone-wolf-pack/)

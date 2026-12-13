@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+<title id="title">Church basement</title><desc id="desc">Folding chairs sit in a loose circle, lit by an amber lamp and a half-open door.</desc>
+<defs>
+<pattern id="fleck" width="9" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".6" fill="#f7cf97" opacity=".28"/><circle cx="5" cy="5" r=".65" fill="#211827" opacity=".4"/></pattern>
+<pattern id="brick" width="54" height="26" patternUnits="userSpaceOnUse"><path d="M0 0h54M0 13h54M27 0v13M0 13v13" stroke="#b19183" stroke-width=".6" opacity=".24" fill="none"/></pattern>
+<linearGradient id="floor" x2="0" y2="1"><stop stop-color="#765852"/><stop offset="1" stop-color="#443442"/></linearGradient>
+<linearGradient id="door" x2=".8" y2="1"><stop stop-color="#f9d79f"/><stop offset="1" stop-color="#cd805c"/></linearGradient>
+<g id="chair" stroke="#271e28" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-13 19-21 44m33-25 9 25m-17-33-14 28m5-28 17 29" fill="none"/><path d="M-15 17h30l6 7h-42z" fill="#ba7e65"/><path d="M-14-12q14-5 28 0l1 15q-15 4-30 0z" fill="#d19b73"/><path d="M-13 3l-2 14m28-14 2 14" fill="none"/></g>
+</defs>
+<path d="M0 0h640v360H0z" fill="#342a39"/><path d="M0 24h640v195H0z" fill="#64535b"/><path d="M0 24h640v195H0z" fill="url(#brick)"/>
+<path d="M0 25h640V6H0zM0 216h640v8H0z" fill="#30252e"/><path d="M0 223h640v137H0z" fill="url(#floor)"/>
+<path d="M0 264h640M0 309h640M125 360l140-137m255 137L381 223M293 360l26-137" stroke="#d4ad90" stroke-width="1" opacity=".32" fill="none"/>
+<path d="M427 226V72h99v154" fill="#372c38" stroke="#291e28" stroke-width="8"/><path d="M439 83h76v143h-76z" fill="url(#door)"/>
+<path d="M515 83l41 20v145l-41-22z" fill="#786058" stroke="#382b36" stroke-width="4"/><circle cx="546" cy="170" r="3.2" fill="#daac76"/><path d="M439 226h76l84 134H293z" fill="#e7b37b" opacity=".26"/>
+<path d="M304 0v44" stroke="#211d29" stroke-width="2"/><path d="M281 67l10-25h26l10 25z" fill="#c58862" stroke="#2b202a" stroke-width="3"/><ellipse cx="304" cy="68" rx="23" ry="4" fill="#f8d198"/>
+<path d="M282 71h45l85 154H185z" fill="#edbc82" opacity=".15"/><path d="M87 171h77v8H87zM94 179v53m63-53v44" fill="#b07e64" stroke="#342832" stroke-width="4"/><path d="M116 170v-23h19v23zM120 142h11v6" fill="#d1ae93" stroke="#342832" stroke-width="2"/>
+<ellipse cx="318" cy="273" rx="131" ry="49" fill="#251d2a" opacity=".27"/><use href="#chair" transform="translate(252 221) scale(.9)"/><use href="#chair" transform="translate(329 214) scale(.84)"/><use href="#chair" transform="translate(389 246) scale(.95)"/><use href="#chair" transform="translate(219 263) scale(.98)"/><use href="#chair" transform="translate(270 290) scale(1.08)"/><use href="#chair" transform="translate(351 292) scale(1.08)"/><path d="M0 0h640v360H0z" fill="url(#fleck)" opacity=".62"/>
+</svg>
