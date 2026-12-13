@@ -23,9 +23,67 @@ const stations = [
       [
         "Experiencers Tent City",
         "experiencers-tent-city"
+      ],
+      [
+        "The Woodlands",
+        "woodlands"
+      ],
+      [
+        "Klimbing Café Woodlands",
+        "klimbing-cafe-woodlands"
+      ],
+      [
+        "The Woodlands Bar",
+        "the-woodlands-bar"
+      ],
+      [
+        "Woodlands Trails",
+        "woodlands-trails"
+      ],
+      [
+        "Woodlands Ski Hill",
+        "woodlands-ski-hill"
+      ],
+      [
+        "The Barn",
+        "the-barn"
+      ],
+      [
+        "Paddlewheel Landing",
+        "paddlewheel-landing"
       ]
     ],
-    "note": "Walk onward from the city edge; neither woodland landmark has its own station."
+    "note": "Walk onward from the city edge for the village, trails and forest landmarks. No additional Métro stations serve the Woodlands."
+  },
+  {
+    "id": "riverdale",
+    "name": "Riverdale",
+    "lines": [
+      "1"
+    ],
+    "xy": [
+      172,
+      172
+    ],
+    "label": [
+      0,
+      -23
+    ],
+    "dest": [
+      [
+        "Riverdale",
+        "riverdale"
+      ],
+      [
+        "Riverdale Café",
+        "riverdale-cafe"
+      ],
+      [
+        "Hugh Fidelity’s Records & Hi-Fi",
+        "hugh-fidelity-records-hi-fi"
+      ]
+    ],
+    "note": "Walk the boutique main street to Riverdale Café and Hugh Fidelity’s Records & Hi-Fi."
   },
   {
     "id": "side-street",
@@ -72,6 +130,10 @@ const stations = [
       [
         "The Marquee",
         "the-marquee"
+      ],
+      [
+        "Klimbing Café Downtown",
+        "klimbing-cafe-downtown"
       ]
     ],
     "note": "One stop for both clubs. They face each other across the street."
@@ -241,7 +303,7 @@ const stations = [
   }
 ];
 const routes = [
-  { id:'1', name:'Cross-City', color:'#f8ae56', d:'M85 140 H140 L220 220 H525 L605 140 H785', stops:['woodland-gate','side-street','club-row','tower-square','stadium','hills-gate'] },
+  { id:'1', name:'Cross-City', color:'#f8ae56', d:'M85 140 H140 L220 220 H525 L605 140 H785', stops:['woodland-gate','riverdale','side-street','club-row','tower-square','stadium','hills-gate'] },
   { id:'2', name:'Harbour', color:'#65d6b3', d:'M80 365 H220 L365 220 L510 365', stops:['west-works','parish-steps','club-row','freight-docks'] },
   { id:'F', name:'Ferry connection', color:'#8ccbf7', d:'M510 365 H660 L715 420', stops:['freight-docks','blacktross'] },
 ];

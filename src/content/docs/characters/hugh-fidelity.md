@@ -17,7 +17,7 @@ sidebar:
   </dl>
 </div>
 
-Hugh owns **Hugh Fidelity**, the record shop. He’s busy with a turntable repair when [Lydia](/capital-city/characters/lydia/) comes in looking for [“Christmas in the Capital”](/capital-city/songs/christmas-in-the-capital/), the single she photographed. Rather than stocking it, he suggests she try Walmart.
+Hugh owns [Hugh Fidelity’s Records & Hi-Fi](/capital-city/locations/hugh-fidelity-records-hi-fi/), the record shop in [Riverdale](/capital-city/locations/riverdale/). He’s busy with a turntable repair when [Lydia](/capital-city/characters/lydia/) comes in looking for [“Christmas in the Capital”](/capital-city/songs/christmas-in-the-capital/), the single she photographed. Rather than stocking it, he suggests she try Walmart.
 
 ## See also
 

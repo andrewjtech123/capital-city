@@ -17,6 +17,7 @@ export default defineConfig({
           { label: 'Reading order', slug: 'reading-order' },
           { label: 'Explore the map', slug: 'map' },
           { label: 'Métro map', slug: 'metro' },
+          { label: 'Woodlands visitor map', slug: 'woodlands-map' },
           { label: 'Music', slug: 'music' },
         ] },
         { label: 'People', items: [

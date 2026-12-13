@@ -16,10 +16,21 @@ const locations = [
   { id: 13, slug: "freight-district", name: "Freight District", x: 690, y: 690, text: "Cargo piers, label inventory, and after-hours rehearsal rooms." },
   { id: 14, slug: "blacktross", name: "Blacktross", x: 578, y: 835, text: "Capital City’s offshore jail, separate from Z Island." },
   { id: 15, slug: "church-basement", name: "Church Basement", x: 287, y: 469, text: "The Lone Wolf Pack’s weekly meeting room. Location is provisional." },
+  { id: 16, slug: "riverdale", name: "Riverdale", x: 410, y: 304, text: "Boutiques, well-kept residential streets, and a main drag built for walking." },
+  { id: 17, slug: "riverdale-cafe", name: "Riverdale Café", x: 432, y: 349, text: "The Manager’s regular spot for business meetings." },
+  { id: 18, slug: "hugh-fidelity-records-hi-fi", name: "Hugh Fidelity’s Records & Hi-Fi", x: 369, y: 335, text: "Records and repairs in Riverdale." },
+  { id: 19, slug: "klimbing-cafe-downtown", name: "Klimbing Café Downtown", x: 597, y: 457, text: "The city location, near Club Row." },
+  { id: 20, slug: "woodlands", name: "The Woodlands", x: 306, y: 113, text: "A village for artists, with cafés, trails and a rural nightlife of its own." },
+  { id: 21, slug: "klimbing-cafe-woodlands", name: "Klimbing Café Woodlands", x: 331, y: 146, text: "The Woodlands location of Klimbing Café." },
+  { id: 22, slug: "the-woodlands-bar", name: "The Woodlands Bar", x: 287, y: 191, text: "Locals call it The Bar." },
+  { id: 23, slug: "woodlands-trails", name: "Woodlands Trails", x: 262, y: 279, text: "Walking connections from the village into the woods." },
+  { id: 24, slug: "woodlands-ski-hill", name: "Woodlands Ski Hill", x: 353, y: 88, text: "Skiing, snowboarding, and lifts above the village." },
+  { id: 25, slug: "the-barn", name: "The Barn", x: 351, y: 188, text: "A converted old barn with a boutique hotel and spa." },
+  { id: 26, slug: "paddlewheel-landing", name: "Paddlewheel Landing", x: 381, y: 146, text: "A small dock for vintage sternwheel sightseeing tours." },
 ].map((place) => ({
   ...place,
   href: base + '/locations/' + place.slug + '/',
-  thumbnail: base + '/atlas/art/' + place.slug + (['experiencers-tent-city', 'blacktross', 'church-basement'].includes(place.slug) ? '.svg' : '.webp'),
+  thumbnail: base + '/atlas/art/' + place.slug + (['experiencers-tent-city', 'blacktross', 'church-basement', 'riverdale', 'riverdale-cafe', 'hugh-fidelity-records-hi-fi', 'klimbing-cafe-downtown', 'woodlands', 'klimbing-cafe-woodlands', 'the-woodlands-bar', 'woodlands-trails', 'woodlands-ski-hill', 'the-barn', 'paddlewheel-landing'].includes(place.slug) ? '.svg' : '.webp'),
 }));
 ---
 <section class="atlas" aria-label="Capital City street and harbour atlas"

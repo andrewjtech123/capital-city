@@ -20,3 +20,5 @@ sidebar:
 A wooded meeting place for **Come As You Are**. The basic relationship on the atlas is that the [Experiencers Tent City](/capital-city/locations/experiencers-tent-city/) is nearby. The forest meetings are distinct from **Come As You Are Live**, the event series that uses venues like [Smaller Than a Nightclub](/capital-city/locations/smaller-than-a-nightclub/).
 
 [Find it on the map](/capital-city/map/).
+
+[Explore the Woodlands visitor map](/capital-city/woodlands-map/) for the village and the surrounding trails.

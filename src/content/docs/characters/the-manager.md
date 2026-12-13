@@ -22,3 +22,5 @@ The Manager books rooms and gets [Andrew](/capital-city/characters/andrew/) and 
 ## See also
 
 [The Big Businessman](/capital-city/characters/the-big-businessman/) · [Andrew](/capital-city/characters/andrew/) · [The Enabler](/capital-city/characters/the-enabler/)
+
+The Manager takes business meetings at [Riverdale Café](/capital-city/locations/riverdale-cafe/).

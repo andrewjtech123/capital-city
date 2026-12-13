@@ -1,0 +1,185 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const landmarks = [
+  {
+    "id": "woodlands",
+    "title": "The Woodlands",
+    "tag": "Village centre",
+    "x": 314,
+    "y": 300,
+    "l": [
+      -12,
+      29,
+      "end"
+    ],
+    "note": "Start here for the village loop or follow the dotted route toward the woods."
+  },
+  {
+    "id": "klimbing-cafe-woodlands",
+    "title": "Klimbing Café Woodlands",
+    "tag": "Village loop",
+    "x": 237,
+    "y": 242,
+    "l": [
+      -18,
+      -14,
+      "end"
+    ],
+    "note": "The village café, distinct from the downtown location."
+  },
+  {
+    "id": "the-woodlands-bar",
+    "title": "The Woodlands Bar",
+    "tag": "Village loop",
+    "x": 252,
+    "y": 363,
+    "l": [
+      -19,
+      2,
+      "end"
+    ],
+    "note": "The local live room, known around town as The Bar."
+  },
+  {
+    "id": "the-barn",
+    "title": "The Barn",
+    "tag": "Village loop",
+    "x": 398,
+    "y": 233,
+    "l": [
+      -8,
+      -21,
+      "end"
+    ],
+    "note": "A converted barn with a boutique hotel and spa."
+  },
+  {
+    "id": "paddlewheel-landing",
+    "title": "Paddlewheel Landing",
+    "tag": "Waterfront",
+    "x": 435,
+    "y": 340,
+    "l": [
+      -13,
+      37,
+      "end"
+    ],
+    "note": "The village dock for vintage sternwheel sightseeing tours; the boat has no established name."
+  },
+  {
+    "id": "woodlands-trails",
+    "title": "Woodlands Trails",
+    "tag": "Forest walks",
+    "x": 473,
+    "y": 159,
+    "l": [
+      -21,
+      -20,
+      "end"
+    ],
+    "note": "The paths leave the village for the woods and the ski-hill trailhead."
+  },
+  {
+    "id": "come-as-you-are-woods",
+    "title": "Come As You Are clearing",
+    "tag": "Forest walks",
+    "x": 615,
+    "y": 199,
+    "l": [
+      19,
+      -12,
+      "start"
+    ],
+    "note": "A gathering clearing in the woods, separate from the village."
+  },
+  {
+    "id": "experiencers-tent-city",
+    "title": "Experiencers Tent City",
+    "tag": "Forest walks",
+    "x": 692,
+    "y": 282,
+    "l": [
+      20,
+      24,
+      "start"
+    ],
+    "note": "The nearby camp, beyond the clearing."
+  },
+  {
+    "id": "woodlands-ski-hill",
+    "title": "Woodlands Ski Hill",
+    "tag": "The slopes",
+    "x": 644,
+    "y": 104,
+    "l": [
+      22,
+      10,
+      "start"
+    ],
+    "note": "The trailhead and lifts for skiing and snowboarding."
+  }
+];
+const place = (slug) => base + '/locations/' + slug + '/';
+---
+<section class="woodlands" aria-label="The Woodlands visitor schematic" data-woodlands>
+  <div class="woodlands-sign"><span aria-hidden="true">W</span><div><strong>Welcome to the Woodlands</strong><small>VILLAGE · FOREST · WATERFRONT · SLOPES</small></div></div>
+  <p class="map-intro">Select a numbered landmark for details. On a phone, swipe the map sideways or use the full stop list below.</p>
+  <div class="map-window" tabindex="0" aria-label="Scrollable Woodlands visitor map">
+    <svg viewBox="0 0 950 500" width="950" height="500" aria-labelledby="woodlands-svg-title woodlands-svg-desc">
+      <title id="woodlands-svg-title">Welcome to the Woodlands visitor map</title>
+      <desc id="woodlands-svg-desc">A village loop connects the café, bar and hotel to the sightseeing dock. Trails climb past the clearing to the camp and ski hill. Numbered places link to the visitor guide.</desc>
+      <defs>
+        <pattern id="woodland-grain" width="10" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".65" fill="#a79576" opacity=".36"/><circle cx="6" cy="5" r=".45" fill="#766247" opacity=".29"/></pattern>
+        <pattern id="woodland-trees" width="33" height="26" patternUnits="userSpaceOnUse"><path d="M4 19h14l-7-14zm14 4h12l-6-12z" fill="#426858" opacity=".5"/></pattern>
+        <pattern id="woodland-waves" width="34" height="15" patternUnits="userSpaceOnUse"><path d="M0 8q8-4 17 0t17 0" fill="none" stroke="#c2e0cf" opacity=".35" stroke-width="1.3"/></pattern>
+      </defs>
+      <path d="M0 0h950v500H0z" fill="#e2c99e"/><path d="M0 0h950v500H0z" fill="url(#woodland-grain)"/>
+      <path d="M297 0h653v355L781 340 708 324 591 293 528 275 467 207 393 182 331 109Z" fill="#9baa85"/>
+      <path d="M297 0h653v355L781 340 708 324 591 293 528 275 467 207 393 182 331 109Z" fill="url(#woodland-trees)"/>
+      <path d="M406 500q34-46 23-81t21-59l26-29q30-24 88-25 66 21 133 32t253 10v152z" fill="#618b87" stroke="#4f7469" stroke-width="3"/>
+      <path d="M406 500q34-46 23-81t21-59l26-29q30-24 88-25 66 21 133 32t253 10v152z" fill="url(#woodland-waves)"/>
+      <path d="M568 77l58-65 40 39 26-27 83 70h-27l-56-43-26 22-40-32-34 36z" fill="#eae2c9" stroke="#5e7666" stroke-width="2"/>
+      <path d="M671 57l-22 40m49-32-16 22m-24-37-18 25m43-5-20 20" stroke="#72887b" stroke-width="1.5"/>
+      <path d="M224 300q-5-58 43-67l87-17q41 1 46 42t43 65q-2 26-51 41l-94 19q-61 10-75-35z" fill="none" stroke="#f8e4b9" stroke-width="14"/>
+      <path d="M224 300q-5-58 43-67l87-17q41 1 46 42t43 65q-2 26-51 41l-94 19q-61 10-75-35z" fill="none" stroke="#7d624f" stroke-width="2.5"/>
+      <path d="M354 216l53-29 66-28 73 24 69 16 57 24 20 59m-219-123 77-42 94-13" fill="none" stroke="#2f5b47" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 9"/>
+      <path d="M524 398h65l-13 15h-42zm10-2v-17h31v17m-22-19v-10h6v10" fill="none" stroke="#e4ebcd" stroke-width="2.5"/>
+      <circle cx="574" cy="397" r="9" fill="none" stroke="#e4ebcd" stroke-width="2.5"/>
+      <text class="zone" x="103" y="175">VILLAGE LOOP</text><text class="zone" x="545" y="455">WOODLANDS WATERFRONT</text><text class="zone" x="751" y="159">FOREST</text>
+      {landmarks.map((s,i) => <a class="wood-node" href={'#visit-' + s.id} aria-label={s.title + ', visitor guide'}>
+        <g transform={'translate(' + s.x + ' ' + s.y + ')'}>
+          <circle r="21" fill="transparent"/><circle class="dot" r="12"/><text class="dot-num" x="0" y="4.5" text-anchor="middle">{i+1}</text>
+          <text class="place-label" x={s.l[0]} y={s.l[1]} text-anchor={s.l[2]}>{s.title}</text>
+        </g>
+      </a>)}
+    </svg>
+  </div>
+  <ul class="wood-legend"><li><i class="walk" aria-hidden="true"></i>Village loop</li><li><i class="trail" aria-hidden="true"></i>Forest trail</li><li><i class="water" aria-hidden="true"></i>Waterfront</li></ul>
+  <h2 id="woodland-stops">Visitor stops</h2>
+  <div class="wood-cards" aria-labelledby="woodland-stops">
+    {landmarks.map((s,i) => <section class="wood-card" id={'visit-' + s.id} tabindex="-1">
+      <div class="wood-card-head"><span aria-hidden="true">{i+1}</span><h3>{s.title}</h3></div>
+      <p class="wood-tag">{s.tag}</p><p>{s.note}</p><a href={place(s.id)}>Atlas entry →</a>
+    </section>)}
+  </div>
+</section>
+
+<style>
+  .woodlands{--cream:#fff2d6;--frame:#72795f;--panel:#253c35}
+  .woodlands-sign{display:flex;gap:.9rem;align-items:center;background:var(--panel);border:1px solid var(--frame);border-radius:.65rem;color:var(--cream);padding:.95rem}
+  .woodlands-sign span{display:grid;place-items:center;flex:none;width:2.65rem;height:2.65rem;background:#ecc988;color:#244039;border-radius:50%;font-size:1.65rem;font-family:Georgia,serif;font-weight:bold}
+  .woodlands-sign strong,.woodlands-sign small{display:block}.woodlands-sign strong{font-size:clamp(1.15rem,4vw,1.65rem)}.woodlands-sign small{font-size:.66rem;font-weight:750;letter-spacing:.11em;margin-top:.2rem}
+  .map-intro{font-size:.85rem;margin:.65rem 0}.map-window{border:1px solid var(--frame);border-radius:.5rem;overflow-x:auto;scrollbar-color:#8b9377 #273d35}
+  .map-window svg{display:block;min-width:45rem;max-width:none;width:100%;height:auto}
+  .zone{fill:#334f45;font-family:Georgia,serif;font-weight:bold;font-size:13px;letter-spacing:2px}
+  .dot{fill:#284538;stroke:#fff0d1;stroke-width:2.5}.dot-num{font-size:12px;font-weight:800;fill:#fff0d1;pointer-events:none}
+  .place-label{fill:#25372b;stroke:#f1dfb8;stroke-width:4;paint-order:stroke;stroke-linejoin:round;font-size:15px;font-weight:780;pointer-events:none}
+  .wood-node:focus-visible,.wood-node:hover{outline:none}.wood-node:hover .dot,.wood-node:focus-visible .dot{fill:#794b36;stroke:#fff0d1;stroke-width:4}
+  .wood-legend{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;font-size:.82rem}.wood-legend li{display:flex;align-items:center;gap:.35rem;margin:0}
+  .wood-legend i{width:1.35rem;height:.7rem;display:block}.walk{border-top:3px solid #bb9e78}.trail{border-top:3px dotted #76a992}.water{background:#618b87;border-radius:.15rem}
+  .wood-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14.5rem),1fr));gap:.65rem;margin-top:.65rem}
+  .wood-card{background:var(--panel);color:var(--cream);border:1px solid var(--frame);border-radius:.6rem;padding:.75rem;scroll-margin-top:4.5rem}
+  .wood-card:target{border-color:#ffd39b;box-shadow:0 0 0 2px #ffd39b}
+  .wood-card-head{display:flex;gap:.5rem;align-items:center}.wood-card-head span{display:grid;place-items:center;width:1.35rem;height:1.35rem;border-radius:50%;background:#f1d298;color:#244039;font-size:.75rem;font-weight:850;flex:none}
+  .wood-card h3{margin:0;font-size:1rem;color:var(--cream)}.wood-card p{margin:.4rem 0;font-size:.83rem}.wood-card .wood-tag{color:#f2d495;text-transform:uppercase;font-size:.66rem;letter-spacing:.07em;font-weight:780}.wood-card a{font-size:.84rem;color:#ffd39b}
+</style>

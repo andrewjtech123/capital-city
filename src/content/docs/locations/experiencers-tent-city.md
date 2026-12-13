@@ -20,3 +20,5 @@ sidebar:
 A cluster of tents near the [Come As You Are woods](/capital-city/locations/come-as-you-are-woods/). It’s associated with **the Experiencers**, the group that promotes shows such as the **Hands Off My Dopamine** fundraiser at [Smaller Than a Nightclub](/capital-city/locations/smaller-than-a-nightclub/). The camp’s exact layout is not established on this map.
 
 [Find it on the map](/capital-city/map/).
+
+[Explore the Woodlands visitor map](/capital-city/woodlands-map/) for the village and the surrounding trails.
