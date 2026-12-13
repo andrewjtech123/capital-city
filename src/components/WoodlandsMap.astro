@@ -117,6 +117,15 @@ const landmarks = [
       "start"
     ],
     "note": "The trailhead and lifts for skiing and snowboarding."
+  },
+  {
+    id: 'capital-river',
+    title: 'Capital River',
+    tag: 'Waterfront',
+    x: 719,
+    y: 419,
+    l: [-22, 5, 'end'],
+    note: 'Paddlewheel Landing sits on the river. Downstream, the Capital River flows into Capital Harbour.'
   }
 ];
 const place = (slug) => base + '/locations/' + slug + '/';
@@ -127,7 +136,7 @@ const place = (slug) => base + '/locations/' + slug + '/';
   <div class="map-window" tabindex="0" aria-label="Scrollable Woodlands visitor map">
     <svg viewBox="0 0 950 500" width="950" height="500" aria-labelledby="woodlands-svg-title woodlands-svg-desc">
       <title id="woodlands-svg-title">Welcome to the Woodlands visitor map</title>
-      <desc id="woodlands-svg-desc">A village loop connects the café, bar and hotel to the sightseeing dock. Trails climb past the clearing to the camp and ski hill. Numbered places link to the visitor guide.</desc>
+      <desc id="woodlands-svg-desc">A village loop connects the café, bar and hotel to the sightseeing dock. Trails climb past the clearing to the camp and ski hill. The Capital River runs past Paddlewheel Landing toward Capital Harbour. Numbered places link to the visitor guide.</desc>
       <defs>
         <pattern id="woodland-grain" width="10" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".65" fill="#a79576" opacity=".36"/><circle cx="6" cy="5" r=".45" fill="#766247" opacity=".29"/></pattern>
         <pattern id="woodland-trees" width="33" height="26" patternUnits="userSpaceOnUse"><path d="M4 19h14l-7-14zm14 4h12l-6-12z" fill="#426858" opacity=".5"/></pattern>
@@ -145,7 +154,7 @@ const place = (slug) => base + '/locations/' + slug + '/';
       <path d="M354 216l53-29 66-28 73 24 69 16 57 24 20 59m-219-123 77-42 94-13" fill="none" stroke="#2f5b47" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 9"/>
       <path d="M524 398h65l-13 15h-42zm10-2v-17h31v17m-22-19v-10h6v10" fill="none" stroke="#e4ebcd" stroke-width="2.5"/>
       <circle cx="574" cy="397" r="9" fill="none" stroke="#e4ebcd" stroke-width="2.5"/>
-      <text class="zone" x="103" y="175">VILLAGE LOOP</text><text class="zone" x="545" y="455">WOODLANDS WATERFRONT</text><text class="zone" x="751" y="159">FOREST</text>
+      <text class="zone" x="103" y="175">VILLAGE LOOP</text><path d="M749 452h109m-9-6 9 6-9 6" fill="none" stroke="#eef1d5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="804" y="475" text-anchor="middle" fill="#eef1d5" font-family="Georgia,serif" font-size="14" font-weight="bold">TO CAPITAL HARBOUR</text><text class="zone" x="751" y="159">FOREST</text>
       {landmarks.map((s,i) => <a class="wood-node" href={'#visit-' + s.id} aria-label={s.title + ', visitor guide'}>
         <g transform={'translate(' + s.x + ' ' + s.y + ')'}>
           <circle r="21" fill="transparent"/><circle class="dot" r="12"/><text class="dot-num" x="0" y="4.5" text-anchor="middle">{i+1}</text>
@@ -154,7 +163,7 @@ const place = (slug) => base + '/locations/' + slug + '/';
       </a>)}
     </svg>
   </div>
-  <ul class="wood-legend"><li><i class="walk" aria-hidden="true"></i>Village loop</li><li><i class="trail" aria-hidden="true"></i>Forest trail</li><li><i class="water" aria-hidden="true"></i>Waterfront</li></ul>
+  <ul class="wood-legend"><li><i class="walk" aria-hidden="true"></i>Village loop</li><li><i class="trail" aria-hidden="true"></i>Forest trail</li><li><i class="water" aria-hidden="true"></i>Capital River</li></ul>
   <h2 id="woodland-stops">Visitor stops</h2>
   <div class="wood-cards" aria-labelledby="woodland-stops">
     {landmarks.map((s,i) => <section class="wood-card" id={'visit-' + s.id} tabindex="-1">

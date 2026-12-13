@@ -28,17 +28,18 @@ const locations = [
   { id: 25, slug: "the-barn", name: "The Barn", x: 351, y: 188, text: "A converted old barn with a boutique hotel and spa." },
   { id: 26, slug: "paddlewheel-landing", name: "Paddlewheel Landing", x: 381, y: 146, text: "A small dock for vintage sternwheel sightseeing tours." },
   { id: 27, slug: "slice-media-building", name: "Slice Media Building", x: 758, y: 322, text: "Downtown media offices and home of Bitch Fork." },
+  { id: 28, slug: "capital-river", name: "Capital River", x: 61, y: 718, text: "From the Woodlands and Paddlewheel Landing downstream into Capital Harbour." },
 ].map((place) => ({
   ...place,
   href: base + '/locations/' + place.slug + '/',
-  thumbnail: base + '/atlas/art/' + place.slug + (['experiencers-tent-city', 'blacktross', 'church-basement', 'riverdale', 'riverdale-cafe', 'hugh-fidelity-records-hi-fi', 'klimbing-cafe-downtown', 'woodlands', 'klimbing-cafe-woodlands', 'the-woodlands-bar', 'woodlands-trails', 'woodlands-ski-hill', 'the-barn', 'paddlewheel-landing', 'slice-media-building'].includes(place.slug) ? '.svg' : '.webp'),
+  thumbnail: base + '/atlas/art/' + place.slug + (['experiencers-tent-city', 'blacktross', 'church-basement', 'riverdale', 'riverdale-cafe', 'hugh-fidelity-records-hi-fi', 'klimbing-cafe-downtown', 'woodlands', 'klimbing-cafe-woodlands', 'the-woodlands-bar', 'woodlands-trails', 'woodlands-ski-hill', 'the-barn', 'paddlewheel-landing', 'slice-media-building', 'capital-river'].includes(place.slug) ? '.svg' : '.webp'),
 }));
 ---
 <section class="atlas" aria-label="Capital City street and harbour atlas"
   data-map-image={base + '/atlas/capital-city.svg'} data-locations={JSON.stringify(locations)}>
   <div class="atlas-frame">
     <div class="canvas" aria-label="Interactive map of Capital City. Use the location list below for direct links.">
-      <img src={base + '/atlas/capital-city.svg'} width="1360" height="900" alt="Illustrated schematic of Capital City streets and harbour"/>
+      <img src={base + '/atlas/capital-city.svg'} width="1360" height="900" alt="Illustrated schematic of Capital City streets, harbour and the Capital River"/>
     </div>
   </div>
   <div class="tools">
@@ -82,7 +83,7 @@ const locations = [
       maxBounds: bounds.pad(0.35),
       maxBoundsViscosity: 0.7,
     });
-    L.imageOverlay(atlas.dataset.mapImage, bounds, { alt: 'Capital City street and harbour atlas' }).addTo(map);
+    L.imageOverlay(atlas.dataset.mapImage, bounds, { alt: 'Capital City street and harbour atlas, including the Capital River' }).addTo(map);
     const fit = () => map.fitBounds(bounds, { animate: false, padding: [12, 12] });
     fit();
     for (const place of locations) {

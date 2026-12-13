@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+<title id="title">Capital River</title><desc id="desc">The river curves between stands of evergreens and passes a wooden landing.</desc>
+<defs><pattern id="waves" width="34" height="16" patternUnits="userSpaceOnUse"><path d="M0 9q9-5 17 0t17 0" fill="none" stroke="#dbedd2" opacity=".4" stroke-width="1.5"/></pattern><pattern id="trees" width="39" height="32" patternUnits="userSpaceOnUse"><path d="M1 25h20L11 3zm20 4h15l-7-19z" fill="#294e44" opacity=".6"/></pattern>
+<path id="river" d="M510-10c-32 74-139 49-194 88-63 45 52 56 80 101 46 75-152 81-183 112-20 20-28 44-16 79h-97c-12-57 4-93 39-121 47-39 189-47 168-72-32-36-141-54-108-112 28-49 148-42 193-75z"/></defs>
+<path fill="#aabc99" d="M0 0h640v360H0z"/><path fill="#739478" d="M0 0h640v92l-70 58 70 83v127H385l39-100-14-82L0 123Z"/><path fill="url(#trees)" d="M0 0h640v92l-70 58 70 83v127H385l39-100-14-82L0 123Z"/>
+<use href="#river" fill="#628f8b" stroke="#355f58" stroke-width="5"/><use href="#river" fill="url(#waves)"/>
+<g transform="translate(401 187) rotate(19)"><path d="M0 0h76v18H0z" fill="#c9a072" stroke="#4d4f41" stroke-width="2"/><path d="M8 0v18m13-18v18m13-18v18m13-18v18m13-18v18" stroke="#78624a"/></g>
+<path d="M0 291h640v69H0z" fill="#203c39" opacity=".95"/><text x="32" y="334" fill="#f6e2b2" font-family="Georgia,serif" font-size="34" font-weight="bold" letter-spacing="2">CAPITAL RIVER</text>
+</svg>
