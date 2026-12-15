@@ -3,8 +3,11 @@ title: Capital City Map
 description: An interactive street and harbour map for readers of Andrew vs. the Enabler.
 ---
 import CapitalAtlas from '../../components/CapitalAtlas.astro';
+import { LinkButton } from '@astrojs/starlight/components';
 
 Follow the story from two venues on the same street to the harbour and beyond. Tap a pin or choose a location from the list.
+
+<LinkButton href="/capital-city/metro/" icon="right-arrow" variant="secondary">Explore the Métro (the Underline)</LinkButton>
 
 <CapitalAtlas />
 
