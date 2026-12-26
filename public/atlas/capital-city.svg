@@ -56,6 +56,12 @@
 <g fill="none" stroke="#fbe8b5" stroke-width="8" stroke-linejoin="round"><path d="M0 263H244L299 306H879L988 263H1360"/><path d="M0 525H300L344 552H686L772 498H1360"/><path d="M1 695H280L339 673H458L533 651H570L659 599H1360"/><path d="M334 0V170L368 214V632L342 712V822"/><path d="M518 0V560L565 629V779"/><path d="M740 0V144L775 178V575L812 645V726"/><path d="M1273 0V655"/><path d="M974 0L896 160L847 236V449L799 546V723"/></g>
 <g fill="none" stroke="#7b5b40" opacity=".8" stroke-dasharray="4 5" stroke-width="1.35"><path d="M0 263H244L299 306H879L988 263H1360"/><path d="M0 525H300L344 552H686L772 498H1360"/><path d="M1 695H280L339 673H458L533 651H570L659 599H1360"/><path d="M334 0V170L368 214V632L342 712V822"/><path d="M518 0V560L565 629V779"/><path d="M740 0V144L775 178V575L812 645V726"/><path d="M1273 0V655"/><path d="M974 0L896 160L847 236V449L799 546V723"/></g>
 <path d="M66 147H245L258 169V226H64Z" stroke="#51634c" stroke-width="2" fill="#9eaa78"/><path d="M66 147H245L258 169V226H64Z" fill="url(#park)"/><text x="130" y="188" fill="#253e32" font-family="Georgia,serif" font-weight="bold" font-size="10" letter-spacing="1.8">NORTH COMMON</text><path d="M76 606H175L202 635V720H70Z" stroke="#51634c" stroke-width="2" fill="#9eaa78"/><path d="M76 606H175L202 635V720H70Z" fill="url(#park)"/><text x="102" y="667" fill="#253e32" font-family="Georgia,serif" font-weight="bold" font-size="10" letter-spacing="1.8">WEST COMMON</text><path d="M761 577H826L864 545V627L834 651H777Z" stroke="#51634c" stroke-width="2" fill="#9eaa78"/><path d="M761 577H826L864 545V627L834 651H777Z" fill="url(#park)"/><text x="779" y="616" fill="#253e32" font-family="Georgia,serif" font-weight="bold" font-size="10" letter-spacing="1.8">RIVER PARK</text>
+<g id="capital-city-park" aria-label="Capital City Park">
+<path d="M536 132H659L674 147V177L661 198H536Z" stroke="#51634c" stroke-width="2" fill="#9eaa78"/>
+<path d="M536 132H659L674 147V177L661 198H536Z" fill="url(#park)" opacity=".66"/>
+<path d="M545 185Q564 147 595 151T659 162" fill="none" stroke="#e3d6a5" stroke-width="2" stroke-dasharray="3 3"/>
+<text x="572" y="190" fill="#253e32" font-family="Georgia,serif" font-weight="bold" font-size="10" letter-spacing="1.3">CITY PARK</text>
+</g>
 <path d="M420 350L488 353L512 365L510 484L431 480Z" fill="#a56962" opacity=".22"/>
 <path d="M526 361L566 363L597 372L598 481H531Z" fill="#a56962" opacity=".22"/>
 <path d="M511 386H524V468H511Z" fill="#fbe8b5"/>
