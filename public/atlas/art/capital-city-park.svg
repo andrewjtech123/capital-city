@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img">
+  <title>Capital City Park</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#728d96"/><stop offset="1" stop-color="#edca89"/></linearGradient>
+    <pattern id="grain" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M1 2h1m4 4h1" stroke="#334538" opacity=".12"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h640v360H0z"/>
+  <path fill="#586b70" d="M0 177h61v-48h28v48h27v-63h34v63h54v-83h31v19h12v64h30V75h54v102h24v-42h34v42h43v-68h28v68h44v-47h37v47h35v-28h30v28h34v65H0z"/>
+  <path d="M0 227Q116 183 250 215T490 215Q562 187 640 219v141H0z" fill="#9aa674"/>
+  <path d="M0 269Q143 205 249 247T472 253Q559 214 640 253v107H0z" fill="#687c55"/>
+  <path d="M410 215C364 239 330 239 347 259s106 32 66 49c-24 10-70 24-108 52" fill="none" stroke="#d5b985" stroke-width="12"/>
+  <g fill="#3e594a">
+    <circle cx="45" cy="210" r="52"/><circle cx="95" cy="230" r="45"/><circle cx="553" cy="222" r="40"/><circle cx="604" cy="204" r="62"/>
+    <path d="M45 218v95h-8v-95m62 12v66h-6v-66m510-20v110h-10V210"/>
+  </g>
+  <path fill="url(#grain)" d="M0 0h640v360H0z"/>
+  <path fill="none" stroke="#31443d" stroke-width="4" d="M2 2h636v356H2z"/>
+</svg>
