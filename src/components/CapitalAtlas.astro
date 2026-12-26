@@ -29,10 +29,11 @@ const locations = [
   { id: 26, slug: "paddlewheel-landing", name: "Paddlewheel Landing", x: 381, y: 146, text: "A small dock for vintage sternwheel sightseeing tours." },
   { id: 27, slug: "slice-media-building", name: "Slice Media Building", x: 758, y: 322, text: "Downtown media offices and home of Bitch Fork." },
   { id: 28, slug: "capital-river", name: "Capital River", x: 61, y: 718, text: "From the Woodlands and Paddlewheel Landing downstream into Capital Harbour." },
+  { id: 29, slug: "capital-city-park", name: "Capital City Park", x: 604, y: 163, text: "The city's big public green, with open lawns and room for outdoor shows." },
 ].map((place) => ({
   ...place,
   href: base + '/locations/' + place.slug + '/',
-  thumbnail: base + '/atlas/art/' + place.slug + (['experiencers-tent-city', 'blacktross', 'church-basement', 'riverdale', 'riverdale-cafe', 'hugh-fidelity-records-hi-fi', 'klimbing-cafe-downtown', 'woodlands', 'klimbing-cafe-woodlands', 'the-woodlands-bar', 'woodlands-trails', 'woodlands-ski-hill', 'the-barn', 'paddlewheel-landing', 'slice-media-building', 'capital-river'].includes(place.slug) ? '.svg' : '.webp'),
+  thumbnail: base + '/atlas/art/' + place.slug + (['experiencers-tent-city', 'blacktross', 'church-basement', 'riverdale', 'riverdale-cafe', 'hugh-fidelity-records-hi-fi', 'klimbing-cafe-downtown', 'woodlands', 'klimbing-cafe-woodlands', 'the-woodlands-bar', 'woodlands-trails', 'woodlands-ski-hill', 'the-barn', 'paddlewheel-landing', 'slice-media-building', 'capital-river', 'capital-city-park'].includes(place.slug) ? '.svg' : '.webp'),
 }));
 ---
 <section class="atlas" aria-label="Capital City street and harbour atlas"
